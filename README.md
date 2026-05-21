@@ -24,7 +24,8 @@
 - 🏗️ Backend Developer — Spring Boot, REST APIs, Clean Architecture  
 - 🧠 Solved **150+ DSA problems** on LeetCode (daily consistency 🔥)  
 - ⚽ Striker · Represented Ujjain at district level  
-- 🎯 Targeting **Backend / SDE Internship (2026)**  
+- 🎯 Targeting **Backend / SDE Internship (2026)**
+- 🤖 Building ML projects
 - ☕ Debugging peak performance: **2 AM**
 
 ---
