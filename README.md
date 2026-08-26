@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Meharjot 👋⚽</h1>
 
 <p align="center">
-  <b>3rd year CSE student · Java Backend Developer · LeetCode Grinder 🔥</b>
+  <b>4th year CSE student · Java Backend Developer · LeetCode Grinder 🔥</b>
 </p>
 
 <p align="center">
