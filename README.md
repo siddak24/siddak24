@@ -20,11 +20,11 @@
 
 ## 🚀 About Me
 
-- 🎓 3rd Year B.Tech CSE @ BVCOE Pune · **8.5 CGPA**
+- 🎓 4th Year B.Tech CSE @ BVCOE Pune · **8.25 CGPA**
+- 🤖 AI Engineer - Built a multimodal AI Smart glass 
 - 🏗️ Backend Developer — Spring Boot, REST APIs, Clean Architecture  
-- 🧠 Solved **150+ DSA problems** on LeetCode (daily consistency 🔥)  
+- 🧠 Solved **250+ DSA problems** on LeetCode (daily consistency 🔥)  
 - ⚽ Striker · Represented Ujjain at district level  
-- 🎯 Targeting **Backend / SDE Internship (2026)**
 - 🤖 Building ML projects
 - ☕ Debugging peak performance: **2 AM**
 
@@ -53,6 +53,7 @@
 ## 🧠 What I Bring
 
 - ⚡ Strong problem-solving mindset (DSA + CP)
+- 🔋 AI understanding and real life project experience
 - 🧱 Clean backend architecture & API design
 - 🚀 Fast learner + consistent execution
 - 🤝 Team player (sports + projects)
